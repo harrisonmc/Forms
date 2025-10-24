@@ -1,0 +1,287 @@
+<html><head>
+<style>
+body {
+  font-family: arial;
+}
+</style>
+<script>
+function updateHash() {
+	ies = document.getElementById('WDCFormMain').getElementsByTagName('input');
+	h='';
+	for (let i = 0; i < ies.length; i++) {
+		if (i != 0) {h = h + '|'};
+		h=h+ies[i].value.replace('|',' ');
+	}
+	h = btoa(h);
+	window.location.hash = h;
+}
+
+
+function updateInputs() {
+	h = window.location.hash;
+	h = atob(h.replace('#',''));
+	ievs = h.split('|');
+	ies = document.getElementById('WDCFormMain').getElementsByTagName('input');
+	for (let i = 0; i < ievs.length; i++) {
+		if (i < ies.length) {ies[i].value = ievs[i]};
+	}
+}
+</script>
+</head>
+<body>
+<div style="
+    width: 11.69in;
+    height: 8.27in;
+    border-style: solid;
+    position: relative;
+" id="WDCFormMain">
+<div style="
+    position: absolute;
+    font-size: 24pt;
+    font-weight: bold;
+    top: .43in;
+    left: 50%;
+    transform: translate(-50%);
+">Job Hazard Analysis</div>
+<div style="
+    position: absolute;
+    font-size: 12pt;
+    top: .9in;
+    left: 50%;
+    transform: translatex(-50%);
+    width: 100%;
+    text-align: center;
+">(The Job Hazard Analysis Instructions (DC-83i) must be used while completing this form.)</div><div style="
+    position: absolute;
+    font-size: 12pt;
+    width: 2.17in;
+    height: 0.32in;
+    background-color: rgb(230,230,230);
+    top: 1.43in;
+    left: .43in;
+"><div style="
+    position: relative;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 12pt;
+    top: 50%;
+    transform: translatey(-50%);
+    text-indent: .125in;
+    ">Project Title</div></div><input style="
+    font-size: 12pt;
+    width: 4.38in;
+    height: 0.32in;
+    top: 5pt;
+    position: absolute;
+    left: 2.7in;
+    top: 1.43in;
+" onchange="updateHash()"><div style="
+    position: absolute;
+    font-size: 12pt;
+    width: 2.17in;
+    height: 0.32in;
+    background-color: rgb(230,230,230);
+    top: 1.83in;
+    left: .43in;
+"><div style="
+    position: relative;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 12pt;
+    top: 50%;
+    transform: translatey(-50%);
+    text-indent: .125in;
+    ">Job Description</div></div><input style="
+    font-size: 12pt;
+    width: 4.38in;
+    height: 0.32in;
+    top: 5pt;
+    position: absolute;
+    left: 2.7in;
+    top: 1.83in;
+" onchange="updateHash()"><div style="
+    position: absolute;
+    font-size: 12pt;
+    width: 2.17in;
+    height: 0.32in;
+    background-color: rgb(230,230,230);
+    top: 2.23in;
+    left: .43in;
+"><div style="
+    position: relative;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 12pt;
+    top: 50%;
+    transform: translatey(-50%);
+    text-indent: .125in;
+    ">Job Location</div></div><input style="
+    font-size: 12pt;
+    width: 4.38in;
+    height: 0.32in;
+    top: 5pt;
+    position: absolute;
+    left: 2.7in;
+    top: 2.23in;
+" onchange="updateHash()"><div style="
+    position: absolute;
+    font-size: 12pt;
+    width: 2.17in;
+    height: 0.32in;
+    background-color: rgb(230,230,230);
+    top: 2.63in;
+    left: .43in;
+"><div style="
+    position: relative;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 12pt;
+    top: 50%;
+    transform: translatey(-50%);
+    text-indent: .125in;
+    ">Scheduled Start Date</div></div><input style="
+    font-size: 12pt;
+    width: 4.38in;
+    height: 0.32in;
+    top: 5pt;
+    position: absolute;
+    left: 2.7in;
+    top: 2.63in;
+" onchange="updateHash()"><div style="
+    position: absolute;
+    font-size: 12pt;
+    width: 2.17in;
+    height: 0.32in;
+    background-color: rgb(230,230,230);
+    top: 3.03in;
+    left: .43in;
+"><div style="
+    position: relative;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 12pt;
+    top: 50%;
+    transform: translatey(-50%);
+    text-indent: .125in;
+    ">Emergency Number(s)</div></div><input style="
+    font-size: 12pt;
+    width: 4.38in;
+    height: 0.32in;
+    top: 5pt;
+    position: absolute;
+    left: 2.7in;
+    top: 3.03in;
+" onchange="updateHash()"><div style="
+    position: absolute;
+    font-size: 12pt;
+    width: 3.64in;
+    height: 0.32in;
+    background-color: rgb(230,230,230);
+    top: 3.43in;
+    left: .43in;
+"><div style="
+    position: absolute;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 12pt;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    left: 50%;
+    ">Job Steps</div></div><div style="
+    position: absolute;
+    font-size: 12pt;
+    width: 3.64in;
+    height: 0.32in;
+    background-color: rgb(230,230,230);
+    top: 3.43in;
+    left: 4.15in;
+"><div style="
+    position: absolute;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 12pt;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    left: 50%;
+    ">Hazards</div></div><div style="
+    position: absolute;
+    font-size: 12pt;
+    width: 3.64in;
+    height: 0.32in;
+    background-color: rgb(230,230,230);
+    top: 3.43in;
+    left: 7.85in;
+"><div style="
+    position: absolute;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 12pt;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    left: 50%;
+    ">Control Methods</div></div><input style="
+    font-size: 12pt;
+    width: 3.64in;
+    height: 0.6in;
+    position: absolute;
+    left: .43in;
+    top: 3.8in;
+" onchange="updateHash()"><input style="
+    font-size: 12pt;
+    width: 3.64in;
+    height: 0.6in;
+    position: absolute;
+    left: 4.15in;
+    top: 3.8in;
+" onchange="updateHash()"><input style="
+    font-size: 12pt;
+    width: 3.64in;
+    height: 0.6in;
+    position: absolute;
+    left: 7.85in;
+    top: 3.8in;
+" onchange="updateHash()"><div style="
+    position: absolute;
+    width: 2.36in;
+    height: 0.39in;
+    background-color: rgb(230,230,230);
+    top: 7in;
+    left: .43in;
+"><div style="
+    position: absolute;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 9pt;
+    top: 3px;
+    left: 3px;
+    ">Prepared By</div></div><div style="
+    position: absolute;
+    width: 2.36in;
+    height: 0.39in;
+    background-color: rgb(230,230,230);
+    top: 7in;
+    left: .43in;
+"><div style="
+    position: absolute;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 9pt;
+    top: 3px;
+    left: 3px;
+    ">Prepared By</div></div><input style="
+    font-size: 9pt;
+    width: 2.36in;
+    height: 0.22in;
+    position: absolute;
+    left: .43in;
+    top: 7.17in;
+    border-style: none;
+    background-color: rgb(230,230,230);
+" onchange="updateHash()"></div>
+
+<script>
+updateInputs()
+window.onhashchange = updateInputs;
+</script>
+
+</body></html>
